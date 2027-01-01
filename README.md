@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I am Anuj Dixit 👋
 
-<!--
-**imanuj04/imanuj04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am learning Multi Cloud + DevOps with AI, 55 Live & Interactive session in 90 Day's with 10 Realtime Project's.
 
-Here are some ideas to get you started:
+[![My 55 Sessions Challenge](https://raw.githubusercontent.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge/main/challenge/cards/imanuj04.svg)](https://github.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am following the [55 Sessions Challenge by CloudDevOpsHub](https://github.com/CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge). You can join too, it is free.
+
+## 📅 My daily progress
+
+| Day | What I learned | LinkedIn post | Proof |
+|---|---|---|---|
+| 1 | DevOps introduction | [Post](PASTE-YOUR-LINKEDIN-POST-LINK) | [Screenshots](https://github.com/imanuj04/MultiCloud-DevOps-AI-Challenge/tree/main/my-progress) |
+
+## 📫 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/anuj004/)
